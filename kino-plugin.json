@@ -1,7 +1,7 @@
 {
   "id": "theme-fusion-vegitto-gogeta",
   "name": "Fusión Vegitto y Gogeta",
-  "version": "1.0.2",
+  "version": "1.0.1",
   "apiVersion": 18,
   "entry": "plugin.js",
   "icon": "icon.png",
