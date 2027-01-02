@@ -1,11 +1,11 @@
 {
-  "id": "theme-vegito-gogeta",
+  "id": "theme-vegitto-gogeta",
   "name": "Vegitto & Gogeta",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "icon": "icon.png",
   "apiVersion": 26,
   "entry": "plugin.js",
-  "description": "Dos temas de fusión para toda la app: Vegito Blue (azul Dios Super Saiyan) y Gogeta Fusion (oro y violeta). Colores, fondo, logo propio y bordes.",
+  "description": "Dos temas de fusión para toda la app: Vegitto Blue (azul Dios Super Saiyan) y Gogeta Fusion (oro y violeta). Colores, fondo, logo propio y bordes.",
   "author": "Fan project",
   "hosts": [],
   "capabilities": [
@@ -28,7 +28,7 @@
   },
   "appThemes": [
     {
-      "id": "vegito-blue",
+      "id": "vegitto-blue",
       "name": {
         "es": "Vegitto Blue",
         "en": "Vegitto Blue"
