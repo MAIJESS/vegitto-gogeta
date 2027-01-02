@@ -1,4 +1,4 @@
-// Vegitto & Gogeta — plugin de temas para Kino TV (apiVersion 18).
+// Vegitto & Gogeta — plugin de temas para Kino TV (apiVersion 26).
 //
 // Los temas (colores, fondo, bordes, logo...) viven como DATOS en kino-plugin.json
 // (campo "appThemes"): no corren código ni usan la red.
@@ -7,7 +7,7 @@
 
 const THEMES = [
   {
-    id: "vegito-blue",
+    id: "vegitto-blue",
     title: "Vegitto Blue",
     titleEn: "Vegitto Blue",
     text: "Azul Dios Super Saiyan, pendientes Potara dorados y bordes angulares.",
