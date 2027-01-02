@@ -1,7 +1,7 @@
 {
   "id": "theme-vegito-gogeta",
   "name": "Vegitto & Gogeta",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "icon": "icon.png",
   "apiVersion": 26,
   "entry": "plugin.js",
@@ -198,7 +198,7 @@
       "assets": [
         {
           "id": "vegitto-blue",
-          "path": "assets/vegitto-blue.webp",
+          "path": "vegitto-blue.webp",
           "sha256": "4fd6179ad0f70b9b35360c2a48088aa65db61cd6c07e4887a89dc36adb704051",
           "bytes": 154032
         }
@@ -375,7 +375,7 @@
       "assets": [
         {
           "id": "gogeta-fusion",
-          "path": "assets/gogeta-fusion.webp",
+          "path": "gogeta-fusion.webp",
           "sha256": "2df0225160c663f121af1d3e9b6ace18095c06dd8d3aa320bdd58fb673be126c",
           "bytes": 142584
         }
